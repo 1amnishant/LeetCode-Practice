@@ -1,11 +1,11 @@
 class Solution {
     public int countPrimes(int n) {
         int count=0;
-        if(n<=1){
-            return 0;
-        }
         boolean [] isPrime= new boolean[n];
         Arrays.fill(isPrime, true);
+        if(n==0 || n==1){
+            return 0;
+        }
         for(int i=2; i<=n/i; i++){
             if(isPrime[i]==true){
                 for(int j=i*i; j<n; j=j+i){
